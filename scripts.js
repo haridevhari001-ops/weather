@@ -1,5 +1,3 @@
-const api_key="6b6484617c0140ffaba114841260907"
-const url="https://api.weatherapi.com/v1//current.json?key=3d1459b9aa7e4537862174434260907&q=tokyo"
 
 
 
